@@ -1,5 +1,5 @@
 {
-  "name": "@felixallistar/coolify-mcp",
+  "name": "@iflow-mcp/coolify-mcp",
   "version": "1.0.5",
   "description": "Model Context Protocol server for Coolify API integration",
   "main": "dist/index.js",
